@@ -57,24 +57,24 @@ playMusic.forEach((element) => {
 let allMusic = Array.from(document.getElementsByClassName('music-card'));
 
 songs = [
-    { songName: 'Guitar song', songDes: 'Mind Relax', songImage: 'Images/1.jpg', songPath: 'Audio/1.mp3' },
-    { songName: 'Legend', songDes: 'Sidhu Moosewala', songImage: 'Images/2.jpg', songPath: 'Audio/2.mp3' },
-    { songName: '295', songDes: 'Sidhu Moosewala', songImage: 'Images/2.jpg', songPath: 'Audio/3.mp3' },
-    { songName: 'Rubicon', songDes: 'Dhanda Nyoliwala', songImage: 'Images/4.jpg', songPath: 'Audio/4.mp3' },
-    { songName: 'Follow', songDes: 'Gaurav Kaswan', songImage: 'Images/15.jpg', songPath: 'Audio/5.mp3' },
-    { songName: 'Ishq Bawla', songDes: 'Dhanda Nyoliwala,Xvir Grewal', songImage: 'Images/6.jpg', songPath: 'Audio/6.mp3' },
-    { songName: 'Syahi 2', songDes: 'Sintaa,Gold E Gill,Heer', songImage: 'Images/5.jpg', songPath: 'Audio/7.mp3' },
-    { songName: 'Syaal', songDes: 'Manu Pahari,Gold E Gill', songImage: 'Images/7.jpg', songPath: 'Audio/8.mp3' },
-    { songName: 'syahi', songDes: 'Sintaa,Gold E Gill,Heer', songImage: 'Images/10.jpg', songPath: 'Audio/9.mp3' },
-    { songName: 'Ishq Ibadat', songDes: 'Birendra Dhillon,Shamsher Lehri', songImage: 'Images/3.jpg', songPath: 'Audio/10.mp3' },
-    { songName: 'Salooq', songDes: 'Jaani,B Prak', songImage: 'Images/9.jpg', songPath: 'Audio/11.mp3' },
-    { songName: 'Be Happy', songDes: 'Chandra Brar,MixSingh', songImage: 'Images/14.jpg', songPath: 'Audio/12.mp3' },
-    { songName: 'Baapu', songDes: 'iSumit Goswam', songImage: 'Images/8.jpg', songPath: 'Audio/13.mp3' },
-    { songName: 'Bye Darling', songDes: 'KD DESIROCK,Ghanu Music', songImage: 'Images/12.jpg', songPath: 'Audio/14.mp3' },
-    { songName: 'Mahabharat', songDes: 'Abby Viral', songImage: 'Images/13.jpg', songPath: 'Audio/15.mp3' },
-    { songName: 'Shiv Tandav', songDes: 'Sachet Tandon,Parampara Tandon', songImage: 'Images/11.jpg', songPath: 'Audio/16.mp3' },
-    { songName: 'Figure', songDes: 'Hallu Mandiaala,Komal Chaudary,shine', songImage: 'Images/17.jpg', songPath: 'Audio/17.mp3' },
-    { songName: 'Red Rose', songDes: 'Kelam Siwach', songImage: 'Images/16.jpg', songPath: 'Audio/18.mp3' }
+    { songName: 'Guitar song', songDes: 'Mind Relax', songImage: 'images/1.jpg', songPath: 'Audio/1.mp3' },
+    { songName: 'Legend', songDes: 'Sidhu Moosewala', songImage: 'images/2.jpg', songPath: 'Audio/2.mp3' },
+    { songName: '295', songDes: 'Sidhu Moosewala', songImage: 'images/2.jpg', songPath: 'Audio/3.mp3' },
+    { songName: 'Rubicon', songDes: 'Dhanda Nyoliwala', songImage: 'images/4.jpg', songPath: 'Audio/4.mp3' },
+    { songName: 'Follow', songDes: 'Gaurav Kaswan', songImage: 'images/15.jpg', songPath: 'Audio/5.mp3' },
+    { songName: 'Ishq Bawla', songDes: 'Dhanda Nyoliwala,Xvir Grewal', songImage: 'images/6.jpg', songPath: 'Audio/6.mp3' },
+    { songName: 'Syahi 2', songDes: 'Sintaa,Gold E Gill,Heer', songImage: 'images/5.jpg', songPath: 'Audio/7.mp3' },
+    { songName: 'Syaal', songDes: 'Manu Pahari,Gold E Gill', songImage: 'images/7.jpg', songPath: 'Audio/8.mp3' },
+    { songName: 'syahi', songDes: 'Sintaa,Gold E Gill,Heer', songImage: 'images/10.jpg', songPath: 'Audio/9.mp3' },
+    { songName: 'Ishq Ibadat', songDes: 'Birendra Dhillon,Shamsher Lehri', songImage: 'images/3.jpg', songPath: 'Audio/10.mp3' },
+    { songName: 'Salooq', songDes: 'Jaani,B Prak', songImage: 'images/9.jpg', songPath: 'Audio/11.mp3' },
+    { songName: 'Be Happy', songDes: 'Chandra Brar,MixSingh', songImage: 'images/14.jpg', songPath: 'Audio/12.mp3' },
+    { songName: 'Baapu', songDes: 'iSumit Goswam', songImage: 'images/8.jpg', songPath: 'Audio/13.mp3' },
+    { songName: 'Bye Darling', songDes: 'KD DESIROCK,Ghanu Music', songImage: 'images/12.jpg', songPath: 'Audio/14.mp3' },
+    { songName: 'Mahabharat', songDes: 'Abby Viral', songImage: 'images/13.jpg', songPath: 'Audio/15.mp3' },
+    { songName: 'Shiv Tandav', songDes: 'Sachet Tandon,Parampara Tandon', songImage: 'images/11.jpg', songPath: 'Audio/16.mp3' },
+    { songName: 'Figure', songDes: 'Hallu Mandiaala,Komal Chaudary,shine', songImage: 'images/17.jpg', songPath: 'Audio/17.mp3' },
+    { songName: 'Red Rose', songDes: 'Kelam Siwach', songImage: 'images/16.jpg', songPath: 'Audio/18.mp3' }
 ]
 
 order = [...songs];
