@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spotify clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Navbar-->>
+   <nav>
+     <div class="left-half">
+       <div class="logo"><i class="fa-brands fa-spotify"></i></div> 
+       <div class="home-icon"><i class="fa-solid fa-house"></i></div>
+       <div class="search-bar">
+        <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+        <input type="text" class="input-box" placeholder="what do you want to play?">
+        <div class="browse"><i class="fa-solid fa-folder-closed"></i></div>
+       </div>
+     </div>
+     <div class="right-half">
+        <div class="right-half-p1">
+            <p class="nav-text">Premium</p>
+            <p class="nav-text">Support</p>
+            <p class="nav-text">Download</p>
+        </div>
+        <div class="right-half-p2">
+            <div class="nav-text"><i class="fa-solid fa-download"></i>install app</div>
+            <div class="nav-text">sign up</div>
+            <button class="login-btn">log in</button>
+        </div>
+     </div>
+   </nav>
+
+   <!--main-left part-->
+   <div class="main">
+            <div class="main-left-part">
+            <div class="library">
+                <p>Your Library</p>
+                <div>+</div>
+            </div>
+
+            <div class="box-container">
+                <div class="box">
+                    <h4>Create your first playlist</h4>
+                    <p>It's easy we'll help you</p>
+                    <button>Create playlist</button>
+                </div>
+                <div class="box">
+                    <div class="box">
+                        <h4>Let's find some podcast to follow</h4>
+                        <p>We'll keep you updated on new updates</p>
+                        <button>Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+   </div>
+
+   <!--main:right-part-->
+
+     <div class="main-right-part">
+            <div class="music-section">
+                <h2>Popular songs</h2>
+                <div class="songs">
+                    <div class="music-card">
+                        <img src="Images/1.jpg">
+                        <div class="music-play-btn"><i id="1" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Guitar song</div>
+                        <div class="img-description">Mind Relax</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/2.jpg">
+                        <div class="music-play-btn"><i id="2" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Legend</div>
+                        <div class="img-description">Sidhu Moosewala</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="images/2.jpg">
+                        <div class="music-play-btn"><i id="3" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">295</div>
+                        <div class="img-description">Sidhu Moosewala</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/4.jpg">
+                        <div class="music-play-btn"><i id="4" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Rubicon</div>
+                        <div class="img-description">Dhanda Nyoliwala</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/15.jpg">
+                        <div class="music-play-btn"><i id="5" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">FOllow</div>
+                        <div class="img-description">Gaurav Kaswan</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/6.jpg">
+                        <div class="music-play-btn"><i id="6" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Ishq Bawla</div>
+                        <div class="img-description">Dhanda Nyoliwala,Xvir Grewal</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="music-section">
+                <h2>Recommended songs</h2>
+                <div class="songs">
+                    <div class="music-card">
+                        <img src="Images/5.jpg">
+                        <div class="music-play-btn"><i id="7" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Syahi 2</div>
+                        <div class="img-description">Sintaa,Gold E Gill,Heer</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/7.jpg">
+                        <div class="music-play-btn"><i id="8" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Syaal</div>
+                        <div class="img-description">Manu Pahari,Gold E Gill</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/10.jpg">
+                        <div class="music-play-btn"><i id="9" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Syahi</div>
+                        <div class="img-description">Sintaa,Gold E Gill,Heer</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/3.jpg">
+                        <div class="music-play-btn"><i id="10" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Ishq Ibadat</div>
+                        <div class="img-description">Birendra Dhillon,Shamsher Lehri</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/9.jpg">
+                        <div class="music-play-btn"><i id="11" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Salooq</div>
+                        <div class="img-description">Jaani,B Prak</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/14.jpg">
+                        <div class="music-play-btn"><i id="12" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Be Happy</div>
+                        <div class="img-description">Chandra Brar,MixSingh</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="music-section">
+                <h2>Recently played</h2>
+                <div class="songs">
+                    <div class="music-card">
+                        <img src="Images/8.jpg">
+                        <div class="music-play-btn"><i id="13" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Baapu</div>
+                        <div class="img-description">Sumit Goswam</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/12.jpg">
+                        <div class="music-play-btn"><i id="14" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Bye Darling</div>
+                        <div class="img-description">KD DESIROCK,Ghanu Music</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/13.jpg">
+                        <div class="music-play-btn"><i id="15" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Mahabharat</div>
+                        <div class="img-description">Abby Viral</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/11.jpg">
+                        <div class="music-play-btn"><i id="16" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Shiv Tandav</div>
+                        <div class="img-description">Sachet Tandon,Parampara Tandon</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/17.jpg">
+                        <div class="music-play-btn"><i id="17" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Figure</div>
+                        <div class="img-description">Hallu Mandiaala,Komal Chaudary,shine</div>
+                    </div>
+                    <div class="music-card">
+                        <img src="Images/16.jpg">
+                        <div class="music-play-btn"><i id="18" class="playMusic fa-solid fa-circle-play"></i></div>
+                        <div class="img-title">Red Rose</div>
+                        <div class="img-description">Kelam Siwach</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- player -->
+    <div class="player-bar">
+        <div class="now-bar">
+            <img src="Images/1.jpg" alt="">
+            <div>
+                <div class="img-title-info">Title 1</div>
+                <div class="img-des-info">this is description for title 1 song</div>
+            </div>
+        </div>
+        <div class="music-controller">
+            <div class="player">
+                <div><i id="shuffle" class="player-btns fa-solid fa-shuffle"></i></div>
+                <div><i id="backward" class="player-btns fa-solid fa-backward-step"></i></div>
+                <div><i id="play" class="player-btns fa-solid fa-circle-play"></i></div>
+                <div><i id="forward" class="player-btns fa-solid fa-forward-step"></i></div>
+                <div><i id="repeat" class="player-btns fa-solid fa-repeat"></i></div>
+            </div>
+
+            <div>
+                <input type="range" id="progressBar" value="0">
+            </div>
+        </div>
+        <div></div>
+    </div>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
